@@ -6,3 +6,6 @@ Here is my documentation
 
 
 ![This is a graph](https://github.com/lufunmbi/user-assistane-Funmbi/blob/main/Graph1.PNG)
+
+
+[bammieyour@outlook.com](mailto:bammieyour@outlook.com)
